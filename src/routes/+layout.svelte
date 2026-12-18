@@ -19,7 +19,7 @@
 <svelte:head>
   <title>{og.title}</title>
   <meta name="description" content={og.description} />
-  <meta name="theme-color" content="#edcf87" />
+  <meta name="theme-color" content="#111111" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Vytesáno do kamene" />
@@ -45,14 +45,18 @@
 <div class="shell">
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand">
-        <span class="brand-mark">V</span>
-        <span>Vytesáno do kamene</span>
-      </a>
+      <div class="header-left">
+        <a href="/" class="brand">
+          <span class="brand-mark">V</span>
+          <span>Vytesáno do kamene</span>
+        </a>
+        {#if page.url.pathname !== '/' && page.url.pathname !== '/novy'}
+          <a href="/novy" class="btn btn-primary btn-sm">Vytesej si svou</a>
+        {/if}
+      </div>
       <nav class="nav">
         <a href="/" class="nav-link" class:active={page.url.pathname === '/'}>Galerie</a>
         <a href="/o-projektu" class="nav-link" class:active={page.url.pathname === '/o-projektu'}>O projektu</a>
-        <a href="/novy" class="btn btn-primary btn-sm">Nechat vytesat</a>
       </nav>
     </div>
   </header>
@@ -81,8 +85,8 @@
   }
 
   .site-header {
-    background: var(--card);
-    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    border-bottom: 2px solid var(--border);
     position: sticky;
     top: 0;
     z-index: 20;
@@ -92,18 +96,27 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding-top: 11px;
-    padding-bottom: 11px;
+    gap: 16px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    flex-wrap: wrap;
+  }
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
     flex-wrap: wrap;
   }
 
   .brand {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-    font-weight: 700;
-    font-size: 1.05rem;
+    gap: 10px;
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 1.18rem;
+    letter-spacing: -0.01em;
     text-decoration: none;
     color: var(--text);
   }
@@ -111,13 +124,14 @@
   .brand-mark {
     width: 28px;
     height: 28px;
-    border-radius: 6px;
-    background: #35383c;
-    color: #edcf87;
+    border-radius: 0;
+    background: #111111;
+    color: #fafaf7;
+    border: 1px solid #111111;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-family: Georgia, serif;
+    font-family: var(--font-serif);
     font-size: 1rem;
     font-weight: 600;
   }
@@ -125,14 +139,14 @@
   .nav {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 18px;
     flex-wrap: wrap;
   }
 
   .nav-link {
     text-decoration: none;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     font-weight: 500;
   }
 
@@ -144,14 +158,14 @@
   .main-content {
     flex: 1;
     width: 100%;
-    padding-top: 22px;
-    padding-bottom: 44px;
+    padding-top: 30px;
+    padding-bottom: 52px;
   }
 
   .site-footer {
-    border-top: 1px solid var(--border);
-    background: var(--card);
-    padding: 14px 0;
+    border-top: 2px solid var(--border);
+    background: var(--bg);
+    padding: 16px 0;
     font-size: 0.82rem;
     color: var(--muted);
   }

@@ -123,7 +123,7 @@
 </script>
 
 <div class="editor-header">
-  <h1>Nechat vytesat vlastní nápis</h1>
+  <h1>Vytesej si svou desku</h1>
   <p class="muted small">Ruční zalamování funguje přes Enter, dlouhé řádky se přizpůsobí automaticky.</p>
 </div>
 
@@ -308,7 +308,7 @@
     {/if}
 
     <button type="submit" class="btn btn-primary submit-btn" disabled={submitting}>
-      {submitting ? 'Tesám návrh…' : 'Nechat vytesat'}
+      {submitting ? 'Tesám…' : 'Vytesat'}
     </button>
   </form>
 </div>
@@ -319,8 +319,12 @@
   }
 
   .editor-header h1 {
-    margin: 0 0 4px;
-    font-size: 1.35rem;
+    margin: 0 0 6px;
+    font-family: var(--font-serif);
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
   }
 
   .editor-header p {
@@ -352,9 +356,10 @@
   }
 
   .canvas-box {
-    border-radius: 6px;
+    border-radius: 0;
+    border: 1px solid var(--border);
     overflow: hidden;
-    background: #2b2d30;
+    background: #232528;
   }
 
   .download-bar {
@@ -408,7 +413,7 @@
     width: 100%;
     padding: 8px 10px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: 0;
     font-family: inherit;
     font-size: 0.92rem;
     background: #fff;
@@ -417,7 +422,7 @@
   textarea:focus,
   input[type='text']:focus,
   select:focus {
-    outline: 2px solid rgba(34, 48, 60, 0.22);
+    outline: 2px solid rgba(155, 28, 28, 0.28);
     border-color: var(--accent);
   }
 
@@ -475,7 +480,7 @@
     height: 30px;
     padding: 2px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: 0;
     background: #fff;
     cursor: pointer;
   }
@@ -483,8 +488,8 @@
   .swatch {
     width: 26px;
     height: 26px;
-    border-radius: 50%;
-    border: 2px solid rgba(0, 0, 0, 0.16);
+    border-radius: 0;
+    border: 1px solid var(--border);
     padding: 0;
     cursor: pointer;
   }
@@ -503,9 +508,9 @@
   .rules-box {
     font-size: 0.8rem;
     color: var(--muted);
-    background: #f8f7f3;
+    background: var(--bg);
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: 0;
     padding: 9px 11px;
   }
 

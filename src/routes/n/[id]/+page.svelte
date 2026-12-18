@@ -231,9 +231,10 @@
   }
 
   .canvas-wrap {
-    border-radius: 6px;
+    border-radius: 0;
+    border: 1px solid var(--border);
     overflow: hidden;
-    background: #2b2d30;
+    background: #232528;
   }
 
   .info-col {
@@ -268,8 +269,11 @@
   }
 
   .block-label {
-    font-size: 0.82rem;
+    font-family: var(--font-meta);
+    font-size: 0.72rem;
     font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
     color: var(--muted);
   }
 
@@ -303,7 +307,7 @@
     width: 100%;
     padding: 7px 9px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: 0;
     font-family: inherit;
     font-size: 0.88rem;
   }

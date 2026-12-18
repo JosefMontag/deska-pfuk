@@ -82,6 +82,8 @@ function mapProposalRow(row) {
   const like = Number(row.like_count || 0);
   const funny = Number(row.funny_count || 0);
   const wall = Number(row.wall_count || 0);
+  const neoliberal = Number(row.neoliberal_count || 0);
+  const academic = Number(row.academic_count || 0);
   return {
     id: row.id,
     text: row.text,
@@ -98,7 +100,14 @@ function mapProposalRow(row) {
     ip_hash: row.ip_hash || null,
     fp_hash: row.fp_hash || null,
     created_at: row.created_at,
-    counts: { like, funny, wall, total: like + funny + wall }
+    counts: {
+      like,
+      funny,
+      wall,
+      neoliberal,
+      academic,
+      total: like + funny + wall + neoliberal + academic
+    }
   };
 }
 
@@ -107,7 +116,9 @@ const SELECT_WITH_COUNTS = `
     p.*,
     COALESCE(SUM(CASE WHEN r.kind = 'like' THEN 1 ELSE 0 END), 0) AS like_count,
     COALESCE(SUM(CASE WHEN r.kind = 'funny' THEN 1 ELSE 0 END), 0) AS funny_count,
-    COALESCE(SUM(CASE WHEN r.kind = 'wall' THEN 1 ELSE 0 END), 0) AS wall_count
+    COALESCE(SUM(CASE WHEN r.kind = 'wall' THEN 1 ELSE 0 END), 0) AS wall_count,
+    COALESCE(SUM(CASE WHEN r.kind = 'neoliberal' THEN 1 ELSE 0 END), 0) AS neoliberal_count,
+    COALESCE(SUM(CASE WHEN r.kind = 'academic' THEN 1 ELSE 0 END), 0) AS academic_count
   FROM proposals p
   LEFT JOIN reactions r ON r.proposal_id = p.id
 `;
@@ -132,7 +143,7 @@ export async function listProposals(
   const orderClause =
     sort === 'new'
       ? `ORDER BY p.created_at DESC`
-      : `ORDER BY (like_count + funny_count + wall_count) DESC, p.created_at DESC`;
+      : `ORDER BY (like_count + funny_count + wall_count + neoliberal_count + academic_count) DESC, p.created_at DESC`;
 
   binds.push(limit);
 
@@ -186,7 +197,9 @@ export async function getReactionCounts(db, proposalId) {
       `SELECT
          COALESCE(SUM(CASE WHEN kind = 'like' THEN 1 ELSE 0 END), 0) AS like_count,
          COALESCE(SUM(CASE WHEN kind = 'funny' THEN 1 ELSE 0 END), 0) AS funny_count,
-         COALESCE(SUM(CASE WHEN kind = 'wall' THEN 1 ELSE 0 END), 0) AS wall_count
+         COALESCE(SUM(CASE WHEN kind = 'wall' THEN 1 ELSE 0 END), 0) AS wall_count,
+         COALESCE(SUM(CASE WHEN kind = 'neoliberal' THEN 1 ELSE 0 END), 0) AS neoliberal_count,
+         COALESCE(SUM(CASE WHEN kind = 'academic' THEN 1 ELSE 0 END), 0) AS academic_count
        FROM reactions
        WHERE proposal_id = ?`
     )
@@ -196,5 +209,14 @@ export async function getReactionCounts(db, proposalId) {
   const like = Number(row?.like_count || 0);
   const funny = Number(row?.funny_count || 0);
   const wall = Number(row?.wall_count || 0);
-  return { like, funny, wall, total: like + funny + wall };
+  const neoliberal = Number(row?.neoliberal_count || 0);
+  const academic = Number(row?.academic_count || 0);
+  return {
+    like,
+    funny,
+    wall,
+    neoliberal,
+    academic,
+    total: like + funny + wall + neoliberal + academic
+  };
 }

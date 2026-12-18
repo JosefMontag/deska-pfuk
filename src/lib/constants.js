@@ -1,5 +1,5 @@
 export const GOOGLE_FONTS_URL =
-  'https://fonts.googleapis.com/css2?family=Brygada+1918:wght@400&family=Cormorant+Garamond:wght@400&family=Crimson+Pro:wght@200;300&family=Newsreader:opsz,wght@6..72,300&family=Petrona:wght@200..400&family=Spectral:wght@200;300&display=swap&subset=latin-ext';
+  'https://fonts.googleapis.com/css2?family=Brygada+1918:wght@400&family=Cormorant+Garamond:wght@400&family=Crimson+Pro:wght@200;300&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300&family=Petrona:wght@200..600&family=Spectral:wght@200;300&display=swap&subset=latin-ext';
 
 export const FONTS = [
   { id: 'Petrona-245', label: 'Petrona (245)', family: '"Petrona", serif', weight: '245', note: 'nejbližší tvar i rovné R' },
@@ -11,9 +11,11 @@ export const FONTS = [
 ];
 
 export const REACTIONS = [
-  { id: 'like', label: 'Líbí se' },
+  { id: 'like', label: 'Líbí' },
   { id: 'funny', label: 'Vtipné' },
-  { id: 'wall', label: 'Chci na zeď' }
+  { id: 'wall', label: 'Vytesat' },
+  { id: 'neoliberal', label: 'Neoliberální' },
+  { id: 'academic', label: 'Akademické' }
 ];
 
 export const STONE_SWATCHES = [

@@ -3,22 +3,26 @@
   import { REACTIONS } from '#lib/constants.js';
   import { getClientFingerprint, getLocalReactions, setLocalReaction } from '#lib/clientId.js';
 
+  function normalizeCounts(src) {
+    const out = {};
+    for (const r of REACTIONS) {
+      out[r.id] = Number(src?.[r.id] || 0);
+    }
+    return out;
+  }
+
   let {
     proposalId,
-    counts = { like: 0, funny: 0, wall: 0 },
+    counts = normalizeCounts(null),
     compact = false
   } = $props();
 
-  let localCounts = $state({ like: 0, funny: 0, wall: 0 });
+  let localCounts = $state(normalizeCounts(null));
   let mine = $state([]);
   let busyKind = $state('');
 
   $effect(() => {
-    localCounts = {
-      like: Number(counts?.like || 0),
-      funny: Number(counts?.funny || 0),
-      wall: Number(counts?.wall || 0)
-    };
+    localCounts = normalizeCounts(counts);
   });
 
   onMount(() => {
@@ -98,31 +102,33 @@
     appearance: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     padding: 5px 10px;
     border: 1px solid var(--border);
-    border-radius: 999px;
-    background: #fff;
+    border-radius: 0;
+    background: var(--surface);
     color: var(--text);
-    font-size: 0.82rem;
+    font-family: var(--font-meta);
+    font-size: 0.78rem;
     font-weight: 500;
     cursor: pointer;
-    transition: background 0.12s ease, border-color 0.12s ease;
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
   }
 
   .compact .react-btn {
-    padding: 4px 9px;
-    font-size: 0.78rem;
+    padding: 3px 7px;
+    font-size: 0.72rem;
+    gap: 4px;
   }
 
   .react-btn:hover {
-    background: #f0efe9;
-    border-color: #bbb8af;
+    background: #efefea;
+    border-color: var(--border);
   }
 
   .react-btn.active {
     background: var(--accent);
-    border-color: var(--accent);
+    border-color: var(--border);
     color: #fff;
   }
 

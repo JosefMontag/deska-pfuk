@@ -200,7 +200,7 @@
   .login-form input {
     padding: 8px 10px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-radius: 0;
   }
 
   .admin-head {
@@ -210,9 +210,16 @@
     margin-bottom: 14px;
   }
 
+  .admin-head h1,
+  .login-card h1 {
+    margin: 0 0 12px;
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
   .admin-head h1 {
     margin: 0;
-    font-size: 1.35rem;
   }
 
   .mode-card {
@@ -230,7 +237,9 @@
 
   .block-section h2 {
     margin: 0 0 12px;
-    font-size: 1.05rem;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 500;
   }
 
   .proposals-admin,
@@ -260,10 +269,10 @@
   }
 
   .og-thumb {
-    border-radius: 5px;
+    border-radius: 0;
     border: 1px solid var(--border);
     object-fit: cover;
-    background: #2b2d30;
+    background: #232528;
     flex-shrink: 0;
   }
 

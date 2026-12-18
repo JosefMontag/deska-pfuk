@@ -56,25 +56,31 @@
   </p>
 
   <p>
-    <a href="/novy" class="btn btn-primary">Nechat vytesat</a>
+    <a href="/novy" class="btn btn-primary">Vytesej si svou</a>
     <a href="/" class="btn">Zpět do galerie</a>
   </p>
 </article>
 
 <style>
   .about-card {
-    max-width: 760px;
+    max-width: 780px;
     margin: 0 auto;
   }
 
   h1 {
     margin-top: 0;
-    font-size: 1.4rem;
+    font-family: var(--font-serif);
+    font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
   }
 
   h2 {
-    margin-top: 22px;
-    font-size: 1.08rem;
+    margin-top: 26px;
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 500;
   }
 
   ul {
@@ -85,7 +91,14 @@
     margin-bottom: 6px;
   }
 
+  .legal-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
   .legal-list li {
-    margin-bottom: 10px;
+    border-left: 3px solid var(--border);
+    padding: 2px 0 2px 14px;
+    margin-bottom: 14px;
   }
 </style>
