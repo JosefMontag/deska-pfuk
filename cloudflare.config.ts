@@ -7,7 +7,7 @@ export default defineConfig({
     compatibilityFlags: ['nodejs_compat'],
     env: {
       DB: bindings.d1({
-        id: '11111111-1111-4111-8111-111111111111',
+        id: '3681241b-02d1-46bc-982f-d93fa3ecd82f',
         name: 'deska-pfuk-db'
       }),
       ADMIN_TOKEN: bindings.secret(),

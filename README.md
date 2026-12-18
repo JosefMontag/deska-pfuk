@@ -31,9 +31,9 @@ Nejnovější SvelteKit 3 + `@sveltejs/adapter-cloudflare` nasazuje web jako Clo
    ```bash
    npx cf auth login
    ```
-2. Vytvoř produkční databázi D1:
+2. Vytvoř produkční databázi D1 v EU a zapiš vrácené `uuid` do `cloudflare.config.ts`:
    ```bash
-   npx cf d1 create deska-pfuk-db
+   npx cf d1 create --name deska-pfuk-db --jurisdiction eu
    ```
 3. Nahraj schéma a úvodní data na vzdálenou databázi (nahraď `<ID>` svým ID databáze):
    ```bash
