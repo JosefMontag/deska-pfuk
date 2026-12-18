@@ -7,7 +7,7 @@ HASH_SALT=sem-dej-dalsi-nahodny-retezec
 # Volitelne: e-mailove notifikace pres Resend (https://resend.com)
 # RESEND_API_KEY=
 # NOTIFY_EMAIL=tvoj@email.cz
-# RESEND_FROM=Deska PF UK <onboarding@resend.dev>
+# RESEND_FROM=Vytesáno do kamene <onboarding@resend.dev>
 
 # Volitelne: notifikace do Telegramu (staci vyplnit Resend nebo Telegram)
 # TELEGRAM_BOT_TOKEN=

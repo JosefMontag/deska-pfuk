@@ -7,7 +7,7 @@
 
   const og = $derived(
     page.data?.og || {
-      title: 'Deska PF UK — Nápisy na žulovou desku',
+      title: 'Vytesáno do kamene | Co vytesat do kamene?',
       description:
         'Navrhni vlastní nápis na žulovou desku na Právnické fakultě UK v Praze.',
       image: `${page.url.origin}/og-image.jpg`,
@@ -22,7 +22,7 @@
   <meta name="theme-color" content="#edcf87" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Deska PF UK" />
+  <meta property="og:site_name" content="Vytesáno do kamene" />
   <meta property="og:locale" content="cs_CZ" />
   <meta property="og:url" content={og.url} />
   <meta property="og:title" content={og.title} />
@@ -46,8 +46,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand">
-        <span class="brand-mark">P</span>
-        <span>Deska PF UK</span>
+        <span class="brand-mark">V</span>
+        <span>Vytesáno do kamene</span>
       </a>
       <nav class="nav">
         <a href="/" class="nav-link" class:active={page.url.pathname === '/'}>Galerie</a>
@@ -63,7 +63,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Josef Montag · Neoficiální recesistický projekt.</span>
+      <span>© 2026 Pepa Montag · Neoficiální iniciativa a otevřená galerie návrhů.</span>
       <span class="footer-links">
         <a href="/o-projektu">Pravidla a o projektu</a>
         <span>·</span>

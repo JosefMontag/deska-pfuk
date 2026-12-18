@@ -811,7 +811,7 @@ export async function exportPlaqueFormat(config, format = 'raw', filename = 'des
     ctx.fillStyle = '#d4d0c5';
     ctx.font = '600 26px system-ui, -apple-system, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('DESKA PF UK', 540, 88);
+    ctx.fillText('VYTESÁNO DO KAMENE', 540, 88);
 
     const drawW = 980;
     const drawH = Math.round(drawW * (plaque.height / plaque.width));
@@ -843,7 +843,7 @@ export async function exportPlaqueFormat(config, format = 'raw', filename = 'des
     ctx.fillStyle = '#d4d0c5';
     ctx.font = '600 30px system-ui, -apple-system, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('DESKA PF UK', 540, 310);
+    ctx.fillText('VYTESÁNO DO KAMENE', 540, 310);
 
     const drawW = 980;
     const drawH = Math.round(drawW * (plaque.height / plaque.width));

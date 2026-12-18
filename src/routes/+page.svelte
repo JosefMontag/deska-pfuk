@@ -7,7 +7,7 @@
 
 <section class="hero card">
   <div class="hero-copy">
-    <h1>Co by mělo stát na desce na Právnické fakultě?</h1>
+    <h1>Co vytesat do kamene?</h1>
     <p>
       Na podestě mezi druhým a třetím patrem PF UK visí kamenná deska s nápisem
       <em>„La propriété, c'est le vol!“</em>. Právo vlastnit majetek přitom chrání český ústavní pořádek,

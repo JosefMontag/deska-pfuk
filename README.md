@@ -1,6 +1,6 @@
-# Deska PF UK
+# Vytesáno do kamene
 
-Webová aplikace ve SvelteKitu 3 pro Cloudflare Workers + Static Assets a databázi Cloudflare D1 (SQLite). Umožňuje vytvářet návrhy nových nápisů na žulovou desku na Právnické fakultě UK v Praze, sdílet je na sociálních sítích a reagovat na návrhy ostatních.
+Webová aplikace ve SvelteKitu 3 pro Cloudflare Workers + Static Assets a databázi Cloudflare D1 (SQLite). Interaktivní galerie a editor návrhů nových nápisů na žulovou desku na Právnické fakultě UK v Praze.
 
 ## Lokální spuštění
 

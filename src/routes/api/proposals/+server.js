@@ -100,7 +100,7 @@ export async function POST({ request, url }) {
   }
 
   await notifyAdmin(env, {
-    subject: `[Deska PF UK] Nový návrh (${status}): ${clean.text.replace(/\s+/g, ' ').slice(0, 60)}`,
+    subject: `[Vytesáno do kamene] Nový návrh (${status}): ${clean.text.replace(/\s+/g, ' ').slice(0, 60)}`,
     text: [
       `ID: ${id}`,
       `Stav: ${status}`,

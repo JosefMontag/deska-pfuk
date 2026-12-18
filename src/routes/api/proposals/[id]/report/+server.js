@@ -37,7 +37,7 @@ export async function POST({ params, request, url }) {
     .run();
 
   await notifyAdmin(env, {
-    subject: `[Deska PF UK] Nahlášení návrhu ${params.id}`,
+    subject: `[Vytesáno do kamene] Nahlášení návrhu ${params.id}`,
     text: [
       `Nápis: ${proposal.text}`,
       reason ? `Důvod: ${reason}` : 'Bez uvedeného důvodu.',

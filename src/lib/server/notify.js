@@ -13,7 +13,7 @@ export async function notifyAdmin(env, { subject, text }) {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          from: env.RESEND_FROM || 'Deska PF UK <onboarding@resend.dev>',
+          from: env.RESEND_FROM || 'Vytesáno do kamene <onboarding@resend.dev>',
           to: [env.NOTIFY_EMAIL],
           subject,
           text

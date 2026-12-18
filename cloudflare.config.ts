@@ -16,7 +16,7 @@ export default defineConfig({
       PUBLIC_TURNSTILE_SITE_KEY: bindings.text(''),
       RESEND_API_KEY: bindings.text(''),
       NOTIFY_EMAIL: bindings.text(''),
-      RESEND_FROM: bindings.text('Deska PF UK <onboarding@resend.dev>'),
+      RESEND_FROM: bindings.text('Vytesáno do kamene <onboarding@resend.dev>'),
       TELEGRAM_BOT_TOKEN: bindings.text(''),
       TELEGRAM_CHAT_ID: bindings.text('')
     }

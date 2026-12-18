@@ -41,7 +41,7 @@
   async function nativeShare() {
     try {
       await navigator.share({
-        title: `„${p.text.replace(/\s+/g, ' ')}“ | Deska PF UK`,
+        title: `„${p.text.replace(/\s+/g, ' ')}“ | Vytesáno do kamene`,
         text: p.note || 'Návrh nového nápisu na desku na Právnické fakultě UK.',
         url: shareUrl()
       });

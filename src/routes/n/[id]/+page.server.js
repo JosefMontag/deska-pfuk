@@ -31,7 +31,7 @@ export async function load({ params, request, cookies, url }) {
   return {
     proposal,
     og: {
-      title: `„${shortTitle}“ | Deska PF UK`,
+      title: `„${shortTitle}“ | Vytesáno do kamene`,
       description: desc,
       image: `${origin}/api/proposals/${encodeURIComponent(proposal.id)}/og.jpg`,
       url: `${origin}/n/${encodeURIComponent(proposal.id)}`
