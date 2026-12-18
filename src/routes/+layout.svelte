@@ -52,7 +52,7 @@
       <nav class="nav">
         <a href="/" class="nav-link" class:active={page.url.pathname === '/'}>Galerie</a>
         <a href="/o-projektu" class="nav-link" class:active={page.url.pathname === '/o-projektu'}>O projektu</a>
-        <a href="/novy" class="btn btn-primary btn-sm">Vytvořit návrh</a>
+        <a href="/novy" class="btn btn-primary btn-sm">Nechat vytesat</a>
       </nav>
     </div>
   </header>
@@ -63,7 +63,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Pepa Montag · Neoficiální iniciativa a otevřená galerie návrhů.</span>
+      <span>© 2026 Pepa Montag · Neoficiální, neoliberální a akademická iniciativa.</span>
       <span class="footer-links">
         <a href="/o-projektu">Pravidla a o projektu</a>
         <span>·</span>

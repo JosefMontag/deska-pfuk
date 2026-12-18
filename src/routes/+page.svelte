@@ -17,7 +17,7 @@
     </p>
   </div>
   <div class="hero-cta">
-    <a href="/novy" class="btn btn-primary">Vytvořit vlastní návrh</a>
+    <a href="/novy" class="btn btn-primary">Nechat vytesat</a>
   </div>
 </section>
 

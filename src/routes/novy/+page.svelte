@@ -123,7 +123,7 @@
 </script>
 
 <div class="editor-header">
-  <h1>Vytvořit návrh na desku</h1>
+  <h1>Nechat vytesat vlastní nápis</h1>
   <p class="muted small">Ruční zalamování funguje přes Enter, dlouhé řádky se přizpůsobí automaticky.</p>
 </div>
 
@@ -308,7 +308,7 @@
     {/if}
 
     <button type="submit" class="btn btn-primary submit-btn" disabled={submitting}>
-      {submitting ? 'Ukládám návrh…' : 'Zveřejnit návrh'}
+      {submitting ? 'Tesám návrh…' : 'Nechat vytesat'}
     </button>
   </form>
 </div>

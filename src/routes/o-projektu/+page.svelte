@@ -6,7 +6,7 @@
     <em>„La propriété, c'est le vol!“</em>, která vznikla v rámci umělecké intervence v roce 2023.
   </p>
   <p>
-    Tento web je neoficiální iniciativa a otevřená galerie návrhů. Umožňuje každému
+    Tento web je neoficiální, neoliberální a akademická iniciativa a otevřená galerie návrhů. Umožňuje každému
     vyzkoušet si, jak by na stejném místě působil jiný nápis, přidat k němu krátkou myšlenku
     a hlasovat o nápadech ostatních.
   </p>
@@ -56,7 +56,7 @@
   </p>
 
   <p>
-    <a href="/novy" class="btn btn-primary">Vytvořit návrh</a>
+    <a href="/novy" class="btn btn-primary">Nechat vytesat</a>
     <a href="/" class="btn">Zpět do galerie</a>
   </p>
 </article>
