@@ -115,10 +115,16 @@
     transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
   }
 
-  .compact .react-btn {
-    padding: 3px 7px;
-    font-size: 0.72rem;
+  .compact {
     gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  .compact .react-btn {
+    padding: 3px 6px;
+    font-size: 0.7rem;
+    gap: 4px;
+    white-space: nowrap;
   }
 
   .react-btn:hover {

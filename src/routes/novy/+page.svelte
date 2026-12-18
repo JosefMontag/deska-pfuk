@@ -86,7 +86,7 @@
     submitting = true;
     try {
       const fp = await getClientFingerprint();
-      const hostLabel = window.location.host || 'deska-pfuk.pages.dev';
+      const hostLabel = window.location.host || 'tesar.pepam.workers.dev';
       const ogJpegB64 = await renderOgJpegBase64({ ...config }, hostLabel);
 
       const res = await fetch('/api/proposals', {

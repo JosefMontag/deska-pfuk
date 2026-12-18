@@ -725,7 +725,7 @@ export async function renderPlaque(canvas, config, { targetWidth = 1400 } = {}) 
   drawEngravedText25D(ctx, w, h, layout, fontObj, w / 2, bandCenterY, trackingEm, textHex);
 }
 
-export async function renderOgJpegBase64(config, footerText = 'deska-pfuk.pages.dev') {
+export async function renderOgJpegBase64(config, footerText = 'tesar.pepam.workers.dev') {
   if (typeof window === 'undefined') return '';
   if (document.fonts) await document.fonts.ready;
 
@@ -798,7 +798,7 @@ export async function exportPlaqueFormat(config, format = 'raw', filename = 'des
     return;
   }
 
-  const hostLabel = window.location.host || 'deska-pfuk.pages.dev';
+  const hostLabel = window.location.host || 'tesar.pepam.workers.dev';
   const out = document.createElement('canvas');
 
   if (format === 'ig-square') {

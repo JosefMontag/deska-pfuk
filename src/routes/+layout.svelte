@@ -43,33 +43,35 @@
 </svelte:head>
 
 <div class="shell">
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="header-left">
-        <a href="/" class="brand">
-          <span class="brand-mark">V</span>
-          <span>Vytesáno do kamene</span>
-        </a>
-        {#if page.url.pathname !== '/' && page.url.pathname !== '/novy'}
-          <a href="/novy" class="btn btn-primary btn-sm">Vytesej si svou</a>
-        {/if}
+  {#if page.url.pathname !== '/'}
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <a href="/" class="brand">
+            <span class="brand-mark">V</span>
+            <span>Vytesáno do kamene</span>
+          </a>
+          {#if page.url.pathname !== '/novy'}
+            <a href="/novy" class="btn btn-primary btn-sm">Vytesej si svou</a>
+          {/if}
+        </div>
+        <nav class="nav">
+          <a href="/" class="nav-link" class:active={page.url.pathname === '/'}>Galerie</a>
+          <a href="/o-projektu" class="nav-link" class:active={page.url.pathname === '/o-projektu'}>O projektu</a>
+        </nav>
       </div>
-      <nav class="nav">
-        <a href="/" class="nav-link" class:active={page.url.pathname === '/'}>Galerie</a>
-        <a href="/o-projektu" class="nav-link" class:active={page.url.pathname === '/o-projektu'}>O projektu</a>
-      </nav>
-    </div>
-  </header>
+    </header>
+  {/if}
 
-  <main class="container main-content">
+  <main class="container main-content" class:home={page.url.pathname === '/'}>
     {@render children()}
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Pepa Montag · Neoficiální, neoliberální a akademická iniciativa.</span>
+      <span>© 2026 Pepa Montag · Neoficiální, neoliberální iniciativa.</span>
       <span class="footer-links">
-        <a href="/o-projektu">Pravidla a o projektu</a>
+        <a href="/o-projektu">O projektu</a>
         <span>·</span>
         <a href="/admin">Správa</a>
       </span>
@@ -160,6 +162,10 @@
     width: 100%;
     padding-top: 30px;
     padding-bottom: 52px;
+  }
+
+  .main-content.home {
+    padding-top: 38px;
   }
 
   .site-footer {

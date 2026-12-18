@@ -2,7 +2,7 @@ import { bindings, defineConfig } from 'cf/config';
 
 export default defineConfig({
   worker: {
-    name: 'deska-pfuk',
+    name: 'tesar',
     compatibilityDate: '2026-01-01',
     compatibilityFlags: ['nodejs_compat'],
     env: {

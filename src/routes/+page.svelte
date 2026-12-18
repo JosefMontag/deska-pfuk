@@ -12,25 +12,23 @@
 </script>
 
 <section class="hero">
-  <div class="hero-eyebrow">Právnická fakulta UK · schodiště mezi 2. a 3. patrem</div>
   <h1>Co vytesat do kamene?</h1>
   <p class="hero-desc">
     Na podestě mezi druhým a třetím patrem PF UK visí kamenná deska s nápisem
     <em>„La propriété, c'est le vol!“</em>. Právo vlastnit majetek přitom chrání český ústavní pořádek,
     evropské i světové dokumenty o lidských právech a občanský zákoník
-    (<a href="/o-projektu#proc">více o motivaci</a>). Navrhni vlastní variantu, napiš k ní krátké
+    (<a href="/o-projektu">více o projektu</a>). Navrhni vlastní variantu, napiš k ní krátké
     zdůvodnění a podívej se, co se líbí ostatním.
   </p>
-  <div class="hero-actions">
-    <a href="/novy" class="btn btn-primary hero-cta-btn">Vytesej si svou</a>
-    <a href="/o-projektu#proc" class="hero-secondary-link">Právní kontext a pravidla →</a>
-  </div>
 </section>
 
 <div class="toolbar">
-  <div class="sort-tabs">
-    <a href="/?sort=top" class="btn btn-sm sort-tab" class:active={data.sort === 'top'}>Nejoblíbenější</a>
-    <a href="/?sort=new" class="btn btn-sm sort-tab" class:active={data.sort === 'new'}>Nejnovější</a>
+  <div class="toolbar-left">
+    <a href="/novy" class="btn btn-primary btn-sm toolbar-cta">Vytesej si svou</a>
+    <div class="sort-tabs">
+      <a href="/?sort=top" class="btn btn-sm sort-tab" class:active={data.sort === 'top'}>Nejoblíbenější</a>
+      <a href="/?sort=new" class="btn btn-sm sort-tab" class:active={data.sort === 'new'}>Nejnovější</a>
+    </div>
   </div>
   <span class="toolbar-count">{countLabel(data.proposals.length)}</span>
 </div>
@@ -78,59 +76,25 @@
 <style>
   .hero {
     border-bottom: 2px solid var(--border);
-    padding-bottom: 30px;
-    margin-bottom: 22px;
-  }
-
-  .hero-eyebrow {
-    font-family: var(--font-meta);
-    font-size: 0.74rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 18px;
   }
 
   .hero h1 {
-    margin: 0 0 14px;
+    margin: 0 0 12px;
     font-family: var(--font-serif);
     font-size: clamp(2.4rem, 5.2vw, 3.8rem);
     font-weight: 500;
-    line-height: 0.99;
+    line-height: 1.02;
     letter-spacing: -0.028em;
-    max-width: 18ch;
+    max-width: none;
   }
 
   .hero-desc {
-    margin: 0 0 22px;
+    margin: 0;
     color: var(--muted);
     font-size: 1.02rem;
-    max-width: 64ch;
-  }
-
-  .hero-actions {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    flex-wrap: wrap;
-  }
-
-  .hero-cta-btn {
-    padding: 10px 20px;
-    font-size: 0.94rem;
-  }
-
-  .hero-secondary-link {
-    color: var(--muted);
-    font-size: 0.9rem;
-    font-weight: 500;
-    text-decoration: none;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 2px;
-  }
-
-  .hero-secondary-link:hover {
-    color: var(--text);
+    max-width: 68ch;
   }
 
   .toolbar {
@@ -138,7 +102,22 @@
     justify-content: space-between;
     align-items: center;
     margin-bottom: 16px;
-    gap: 10px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .toolbar-cta,
+  .sort-tab {
+    padding: 6px 13px;
+    font-size: 0.82rem;
+    line-height: 1.2;
   }
 
   .sort-tabs {
@@ -148,7 +127,6 @@
 
   .sort-tab {
     font-family: var(--font-meta);
-    font-size: 0.8rem;
   }
 
   .toolbar-count {
@@ -167,13 +145,13 @@
     border-left: 1px solid var(--border);
   }
 
-  @media (max-width: 980px) {
+  @media (max-width: 1120px) {
     .gallery-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 
-  @media (max-width: 640px) {
+  @media (max-width: 680px) {
     .gallery-grid {
       grid-template-columns: 1fr;
     }

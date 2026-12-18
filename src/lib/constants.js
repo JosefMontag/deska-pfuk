@@ -14,8 +14,7 @@ export const REACTIONS = [
   { id: 'like', label: 'Líbí' },
   { id: 'funny', label: 'Vtipné' },
   { id: 'wall', label: 'Vytesat' },
-  { id: 'neoliberal', label: 'Neoliberální' },
-  { id: 'academic', label: 'Akademické' }
+  { id: 'neoliberal', label: 'Neoliberální' }
 ];
 
 export const STONE_SWATCHES = [
