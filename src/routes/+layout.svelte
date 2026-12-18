@@ -63,7 +63,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Neoficiální studentský a akademický recesistický projekt.</span>
+      <span>© 2026 Josef Montag · Neoficiální recesistický projekt.</span>
       <span class="footer-links">
         <a href="/o-projektu">Pravidla a o projektu</a>
         <span>·</span>

@@ -10,8 +10,10 @@
     <h1>Co by mělo stát na desce na Právnické fakultě?</h1>
     <p>
       Na podestě mezi druhým a třetím patrem PF UK visí kamenná deska s nápisem
-      <em>„La propriété, c'est le vol!“</em>. Navrhni vlastní variantu, napiš k ní krátké zdůvodnění
-      a podívej se, co se líbí ostatním.
+      <em>„La propriété, c'est le vol!“</em>. Právo vlastnit majetek přitom chrání český ústavní pořádek,
+      evropské i světové dokumenty o lidských právech a občanský zákoník
+      (<a href="/o-projektu#proc">více o motivaci</a>). Navrhni vlastní variantu, napiš k ní krátké
+      zdůvodnění a podívej se, co se líbí ostatním.
     </p>
   </div>
   <div class="hero-cta">
