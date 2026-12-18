@@ -1,0 +1,14 @@
+ADMIN_TOKEN=sem-dej-silne-nahodne-heslo
+HASH_SALT=sem-dej-dalsi-nahodny-retezec
+
+# Volitelne: Cloudflare Turnstile (proti botum)
+# TURNSTILE_SECRET_KEY=
+
+# Volitelne: e-mailove notifikace pres Resend (https://resend.com)
+# RESEND_API_KEY=
+# NOTIFY_EMAIL=tvoj@email.cz
+# RESEND_FROM=Deska PF UK <onboarding@resend.dev>
+
+# Volitelne: notifikace do Telegramu (staci vyplnit Resend nebo Telegram)
+# TELEGRAM_BOT_TOKEN=
+# TELEGRAM_CHAT_ID=

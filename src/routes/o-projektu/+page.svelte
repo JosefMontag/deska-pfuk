@@ -1,0 +1,58 @@
+<article class="card about-card">
+  <h1>O projektu</h1>
+  <p>
+    V budově Právnické fakulty Univerzity Karlovy v Praze (na podestě mezi druhým a třetím patrem)
+    je umístěna kamenná deska s vyrytým citátem Pierra-Josepha Proudhona
+    <em>„La propriété, c'est le vol!“</em>, která vznikla v rámci umělecké intervence v roce 2023.
+  </p>
+  <p>
+    Tento web je neoficiální studentský a akademický recesistický projekt. Umožňuje každému
+    vyzkoušet si, jak by na stejném místě působil jiný nápis, přidat k němu krátkou myšlenku
+    a hlasovat o nápadech ostatních.
+  </p>
+
+  <h2>Pravidla</h2>
+  <ul>
+    <li>Návrhy a doprovodné texty musí zůstat v mezích slušnosti.</li>
+    <li>Nepřipouštíme osobní útoky, vydávání se za cizí osoby ani nezákonný obsah.</li>
+    <li>Podpis u návrhu je dobrovolný a neověřený; nevyplněný údaj se zobrazí jako Anonym.</li>
+    <li>Provozovatel si vyhrazuje právo nevhodné návrhy skrýt, smazat nebo omezit jejich odesílání.</li>
+  </ul>
+
+  <h2>Soukromí a technická poznámka</h2>
+  <p class="muted small">
+    Web nevyžaduje registraci ani sledovací analytiku. Pro základní ochranu proti spamu a opakovanému
+    hlasování se IP adresa ukládá pouze jako jednosměrný kryptografický hash s tajným klíčem,
+    nikoli v čitelné podobě.
+  </p>
+
+  <p>
+    <a href="/novy" class="btn btn-primary">Vytvořit návrh</a>
+    <a href="/" class="btn">Zpět do galerie</a>
+  </p>
+</article>
+
+<style>
+  .about-card {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    margin-top: 0;
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    margin-top: 22px;
+    font-size: 1.08rem;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 6px;
+  }
+</style>

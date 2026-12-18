@@ -1,0 +1,26 @@
+{
+  "name": "deska-pfuk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "npm run build && vite preview",
+    "db:init:local": "node scripts/db-local.mjs migrations/0001_init.sql",
+    "db:seed:local": "node scripts/db-local.mjs migrations/0002_seed.sql",
+    "deploy": "npm run build && cf deploy"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-cloudflare": "^10.0.1",
+    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "cf": "^1.1.0",
+    "svelte": "^5.61.1",
+    "vite": "^8.4.4",
+    "wrangler": "^4.176.0"
+  }
+}
